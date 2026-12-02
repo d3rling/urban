@@ -1,0 +1,75 @@
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+.btn {
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.9rem;
+    padding: 8px 15px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+
+}
+
+.btn:hover {
+    background-color: #e0e0e0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.prod {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+    position: relative;
+}
+
+.filters-sidebar {
+    width: 250px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.filters-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.amir {
+    display: flex;
+}
+
+.container {
+    width: 1200px;
+    padding: 20px;
+    margin: 0 auto;
+}
+
+.footer {
+    background-color: #fff;
+    border-top: 1px solid #e0e0e0;
+    margin-top: 50px;
+    padding: 30px 0 0;
+}
